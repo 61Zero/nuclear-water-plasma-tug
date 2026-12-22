@@ -1,4 +1,5 @@
 # Nuclear Water-Plasma Electric Orbital Tug (10 MWe) — Engineering Specification (Rev 5.4.1)
+[![DOI](https://shields.io/badge/DOI-10.5281%2Fzenodo.25519527-blue.svg)](https://doi.org/10.5281/zenodo.25519527)
 
 > *«Вынести тяжёлую индустрию и вычислительные контуры за пределы атмосферы, оставив Землю чистой колыбелью жизни, а воду — превратить в экологичное рабочее тело для межпланетных трасс».*
 >
